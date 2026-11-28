@@ -1,1 +1,0 @@
-# sampada-ai-form
